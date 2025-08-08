@@ -1,4 +1,4 @@
-# Mi Aplicación Flask Containerizada
+# App Image
 
 Una aplicación web simple desarrollada con Flask que muestra una página personalizable con variables de entorno.
 
